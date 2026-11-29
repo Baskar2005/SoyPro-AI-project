@@ -1,0 +1,16 @@
+{
+  "name": "soypro-ai-backend",
+  "version": "1.0.0",
+  "description": "SoyPro AI Node.js/Express API with MongoDB models and Python ML/LP bridges",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "mongoose": "^8.9.5"
+  }
+}
