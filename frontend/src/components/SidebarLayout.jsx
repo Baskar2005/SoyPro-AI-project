@@ -82,7 +82,15 @@ export default function SidebarLayout({
           })}
         </nav>
 
-        <div className="border-t border-[#E4E0D8] p-2">
+        <div className="space-y-1 border-t border-[#E4E0D8] p-2">
+          <a
+            href="./judge-validation/"
+            title="Judge Validation Portal"
+            className="flex w-full items-center gap-2.5 rounded-md px-2.5 py-2 text-xs font-medium text-[#5C6B57] hover:bg-[#F2EFE8] hover:text-[#1C2420]"
+          >
+            <ClipboardCheck className="h-4 w-4 shrink-0 text-[#5C6B57]" />
+            {!collapsed && <span>Judge Validation</span>}
+          </a>
           <button
             onClick={onBackToLanding}
             title="Return to Landing Page"

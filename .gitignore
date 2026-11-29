@@ -6,6 +6,7 @@ node_modules/
 dist/
 **/dist/
 build/
+pages-dist/
 
 # Environment & secrets
 .env

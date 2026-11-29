@@ -44,10 +44,16 @@ export default function LandingPage({ onEnterDashboard, latestMarket, inventory,
             </div>
           </div>
 
-          <div className="flex items-center gap-4">
+          <div className="flex items-center gap-3">
             <span className="hidden rounded bg-[#B45309]/10 px-2 py-1 font-mono-tabular text-[11px] font-medium text-[#B45309] sm:inline-block">
               DEMO · SAMPLE DATA ONLY
             </span>
+            <a
+              href="./judge-validation/"
+              className="hidden rounded-md border border-[#E4E0D8] bg-white px-3 py-2 text-xs font-medium text-[#535E58] transition-colors hover:bg-[#F2EFE8] hover:text-[#1C2420] sm:inline-flex"
+            >
+              Judge Validation
+            </a>
             <button
               onClick={onEnterDashboard}
               className="inline-flex items-center gap-1.5 rounded-md bg-[#1B4332] px-4 py-2 text-xs font-semibold text-[#F8F6F1] transition-colors hover:bg-[#143326]"

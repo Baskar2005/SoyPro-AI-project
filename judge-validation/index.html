@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SoyPro AI — Judge Validation Portal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Sticky Navigation -->
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="#overview" class="brand-mark">
+        <span class="brand-badge">SP</span>
+        <span>
+          <span class="brand-title">SOYPRO AI</span>
+          <span class="brand-sub">Judge Validation Portal</span>
+        </span>
+      </a>
+
+      <ul id="navLinks" class="nav-links">
+        <li><a href="#overview">Overview</a></li>
+        <li><a href="#problem">Problem</a></li>
+        <li><a href="#solution">Solution</a></li>
+        <li><a href="#architecture">Architecture</a></li>
+        <li><a href="#innovation">Innovation</a></li>
+        <li><a href="#technology">Technology</a></li>
+        <li><a href="#prototype">Prototype</a></li>
+        <li><a href="#impact">Impact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="mobileMenuBtn" class="mobile-menu-btn" type="button" aria-label="Toggle navigation">Menu</button>
+        <a href="../" class="btn btn-primary btn-sm">Explore Live Application →</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- A. Hero / Project Identity -->
+    <section id="overview" class="section fade-in">
+      <div class="container hero-grid">
+        <div>
+          <div class="pill">
+            <span class="pill-dot"></span>
+            ABT-CPD Soybean Procurement Decision Support System
+          </div>
+          <h1>Turning Market Uncertainty into Procurement Intelligence.</h1>
+          <p class="lead">
+            An AI-powered soybean procurement decision-support platform designed to optimize purchasing decisions through market forecasting, sourcing intelligence and inventory optimization.
+          </p>
+          <div class="hero-actions">
+            <a href="../" class="btn btn-primary">Explore Live Application →</a>
+            <a href="#solution" class="btn btn-secondary">Explore Our Solution</a>
+          </div>
+        </div>
+
+        <div class="terminal-card">
+          <div class="terminal-card-header">
+            <span>VALIDATION SNAPSHOT · INR (en-IN)</span>
+            <span class="status-badge badge-amber">SYNTHETIC DEMO DATA</span>
+          </div>
+          <div class="kv-grid">
+            <div class="kv-cell">
+              <div class="kv-label">Domestic Spot</div>
+              <div class="kv-value">₹510.70<span style="font-size:12px;color:var(--text-muted)">/MT</span></div>
+            </div>
+            <div class="kv-cell">
+              <div class="kv-label">Intl Landed</div>
+              <div class="kv-value" style="color:var(--accent-forest)">₹521.51<span style="font-size:12px;color:var(--text-muted)">/MT</span></div>
+            </div>
+          </div>
+          <div class="kv-row">
+            <span>Sample Silo Inventory</span>
+            <strong class="mono">1,850 MT (₹9,44,795)</strong>
+          </div>
+          <div class="kv-row">
+            <span>FX Reference Basis</span>
+            <strong class="mono">1 USD = ₹84.50 (Sample FBIL)</strong>
+          </div>
+          <div class="kv-row">
+            <span>Architecture Mode</span>
+            <strong class="mono">Static Portal + React Terminal</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- B. Problem Understanding -->
+    <section id="problem" class="section section-white">
+      <div class="container">
+        <span class="eyebrow eyebrow-amber">01 / PROBLEM UNDERSTANDING</span>
+        <h2>Why Soybean Procurement Requires Decision Intelligence</h2>
+        <p class="lead">
+          Procurement teams at ABT-CPD balance volatile agricultural markets, maritime transit lags, and continuous plant crush demand.
+        </p>
+
+        <div class="problem-list">
+          <div class="problem-item">
+            <span class="problem-num">01</span>
+            <div>
+              <strong>Soybean is a primary raw material for ABT-CPD.</strong>
+              <p style="margin:4px 0 0;font-size:13px;color:var(--text-muted)">Continuous crushing and processing operations depend on uninterrupted raw-material availability across storage silos.</p>
+            </div>
+          </div>
+          <div class="problem-item">
+            <span class="problem-num">02</span>
+            <div>
+              <strong>Domestic and international prices fluctuate.</strong>
+              <p style="margin:4px 0 0;font-size:13px;color:var(--text-muted)">Seasonal harvest cycles, export duties, and global supply shifts create rapid price movements and shifting arbitrage spreads.</p>
+            </div>
+          </div>
+          <div class="problem-item">
+            <span class="problem-num">03</span>
+            <div>
+              <strong>Procurement timing and quantity are difficult to optimize.</strong>
+              <p style="margin:4px 0 0;font-size:13px;color:var(--text-muted)">Buying too early ties up working capital and silo capacity; buying too late risks higher spot rates.</p>
+            </div>
+          </div>
+          <div class="problem-item">
+            <span class="problem-num">04</span>
+            <div>
+              <strong>Landed costs and supplier lead times affect sourcing decisions.</strong>
+              <p style="margin:4px 0 0;font-size:13px;color:var(--text-muted)">A lower FOB quote can become uneconomical once ocean freight, FX conversion, import duty, port clearing, and inland haulage are included.</p>
+            </div>
+          </div>
+          <div class="problem-item">
+            <span class="problem-num">05</span>
+            <div>
+              <strong>Inventory shortages can interrupt production.</strong>
+              <p style="margin:4px 0 0;font-size:13px;color:var(--text-muted)">When stock cover drops below international transit lead times (22+ days), plant continuity is exposed to shipping delays.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- C. Proposed Solution -->
+    <section id="solution" class="section">
+      <div class="container">
+        <span class="eyebrow">02 / PROPOSED SOLUTION</span>
+        <h2>Six Integrated Decision-Support Modules</h2>
+        <p class="lead">SoyPro AI unifies market tracking, ML forecasting, landed-cost normalization, and Linear Programming optimization.</p>
+
+        <div class="grid-3" style="margin-top:28px">
+          <article class="card">
+            <div class="card-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            </div>
+            <h3>1. Market Intelligence</h3>
+            <p>Tracks domestic spot and international landed quotes in INR, identifies seasonal cycles, and supports manual quote updates.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
+            </div>
+            <h3>2. AI Price Forecasting</h3>
+            <p>Generates 14-to-90-day forward curves with 80% and 95% confidence bands, distinguishing historical actuals from predictions.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 12l2 2 4-4"/></svg>
+            </div>
+            <h3>3. Procurement Optimization</h3>
+            <p>Solves multi-period Linear Programming schedules for optimal order timing, quantity, and channel mix within budget and silo limits.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v18"/><path d="M5 8h14"/><path d="M3 16l4-8 4 8H3z"/><path d="M13 16l4-8 4 8h-8z"/></svg>
+            </div>
+            <h3>4. Domestic vs International Comparison</h3>
+            <p>Normalizes FOB quotes using an explicit USD/INR reference rate plus freight, duty, insurance, port fees, and inland haulage.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18"/><path d="M5 21V7l7-4 7 4v14"/></svg>
+            </div>
+            <h3>5. Inventory Monitoring</h3>
+            <p>Monitors silo stock, INR valuation, daily/monthly crush consumption, supplier lead times, and safety-stock breach alerts.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/></svg>
+            </div>
+            <h3>6. Scenario Analysis</h3>
+            <p>Stress-tests sudden price spikes, port delays, and lot sizes to quantify cost variance and supply continuity exposure.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- D. System Architecture -->
+    <section id="architecture" class="section section-white">
+      <div class="container">
+        <span class="eyebrow">03 / SYSTEM ARCHITECTURE</span>
+        <h2>Modular End-to-End Decision Pipeline</h2>
+        <p class="lead">Decoupled architecture separating presentation, API orchestration, persistence, ML forecasting, and LP optimization.</p>
+
+        <div class="arch-wrapper">
+          <div class="pipeline" aria-label="SoyPro AI Data Flow Pipeline">
+            <div class="pipeline-node">Data Sources <span>Domestic Mandi · Intl FOB · Silo Telemetry</span></div>
+            <div class="pipeline-arrow">↓</div>
+            <div class="pipeline-node">Data Processing <span>FX Normalization (INR) · Landed Cost Stack</span></div>
+            <div class="pipeline-arrow">↓</div>
+            <div class="pipeline-node">AI Forecasting Engine <span>Ridge Seasonal-Harmonic · 80%/95% CI</span></div>
+            <div class="pipeline-arrow">↓</div>
+            <div class="pipeline-node">Procurement Optimization Engine <span>SciPy HiGHS / OR-Tools LP Solver</span></div>
+            <div class="pipeline-arrow">↓</div>
+            <div class="pipeline-node">Inventory &amp; Risk Analysis <span>Cover Days · Lead-Time &amp; Safety Alerts</span></div>
+            <div class="pipeline-arrow">↓</div>
+            <div class="pipeline-node" style="border-left-color:var(--accent-amber)">Management Decision Dashboard <span>Explainable Plan · CSV/JSON Briefs</span></div>
+          </div>
+
+          <div class="tier-stack">
+            <div class="tier-card">
+              <h4>1. Frontend Presentation Layer <span class="status-badge badge-forest">React + Vite + Recharts</span></h4>
+              <p>Commodity Intelligence Terminal UI with 9 operational modules, <code>en-IN</code> INR formatting, and deterministic client-side demo fallback for static GitHub Pages hosting.</p>
+            </div>
+            <div class="tier-card">
+              <h4>2. Backend API Gateway <span class="status-badge badge-olive">Node.js + Express.js</span></h4>
+              <p>REST endpoints (<code>/api/dashboard</code>, <code>/api/forecast</code>, <code>/api/optimize</code>, <code>/api/fx-config</code>) orchestrating data persistence and Python subprocess bridges.</p>
+            </div>
+            <div class="tier-card">
+              <h4>3. Database Layer <span class="status-badge badge-olive">MongoDB (Mongoose)</span></h4>
+              <p>Persistent schemas for historical market quotes, procurement orders, and silo inventory state, with automatic in-memory sample store fallback.</p>
+            </div>
+            <div class="tier-card">
+              <h4>4. ML Forecasting Service <span class="status-badge badge-forest">Python · Pandas · Scikit-learn</span></h4>
+              <p><code>services/ml_forecasting/forecast.py</code> fits exponentially weighted Ridge regression over Fourier seasonal harmonics to project short/medium-term price curves.</p>
+            </div>
+            <div class="tier-card">
+              <h4>5. Optimization Service <span class="status-badge badge-forest">Python · SciPy HiGHS / OR-Tools</span></h4>
+              <p><code>services/optimization/optimize.py</code> minimizes landed purchase + holding + safety-breach costs subject to capacity, lead-time, and budget constraints.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- E. Innovation & Uniqueness -->
+    <section id="innovation" class="section">
+      <div class="container">
+        <span class="eyebrow">04 / INNOVATION &amp; UNIQUENESS</span>
+        <h2>Beyond Forecasting: Prescriptive &amp; Explainable Decisions</h2>
+
+        <div class="grid-5" style="margin-top:28px">
+          <div class="card">
+            <h3>Predictive Intelligence</h3>
+            <p>Combines seasonal price forecasts with confidence bands rather than relying on static historical averages.</p>
+          </div>
+          <div class="card">
+            <h3>Dynamic Landed Parity</h3>
+            <p>Converts foreign quotes via explicit FX rates and adds freight, duty, and port haulage before comparing channels.</p>
+          </div>
+          <div class="card">
+            <h3>Inventory-Aware Sizing</h3>
+            <p>Ties purchase recommendations directly to plant daily burn, safety-stock floors, and supplier lead times.</p>
+          </div>
+          <div class="card">
+            <h3>Scenario Stress-Testing</h3>
+            <p>Quantifies cost and stockout exposure under sudden price shocks and maritime port delays.</p>
+          </div>
+          <div class="card">
+            <h3>Explainable Briefs</h3>
+            <p>Answers when, how much, which channel, estimated landed cost, and key management risks in plain language.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- F. Technology Stack -->
+    <section id="technology" class="section section-white">
+      <div class="container">
+        <span class="eyebrow">05 / TECHNOLOGY STACK</span>
+        <h2>Production-Aligned Modular Tooling</h2>
+
+        <div class="grid-3" style="margin-top:28px">
+          <div class="card card-subtle">
+            <span class="eyebrow" style="margin-bottom:4px">FRONTEND</span>
+            <h3>React.js, Tailwind CSS, Recharts</h3>
+            <p>Responsive Commodity Intelligence Terminal with Lucide icons and <code>en-IN</code> INR formatting.</p>
+          </div>
+          <div class="card card-subtle">
+            <span class="eyebrow" style="margin-bottom:4px">BACKEND</span>
+            <h3>Node.js, Express.js</h3>
+            <p>Modular REST API gateway with FX conversion and Python service bridges.</p>
+          </div>
+          <div class="card card-subtle">
+            <span class="eyebrow" style="margin-bottom:4px">DATABASE</span>
+            <h3>MongoDB</h3>
+            <p>Mongoose document schemas for market prices, PO ledger, and silo state.</p>
+          </div>
+          <div class="card card-subtle">
+            <span class="eyebrow" style="margin-bottom:4px">MACHINE LEARNING</span>
+            <h3>Python, Pandas, NumPy, Scikit-learn</h3>
+            <p>Time-series seasonal-harmonic Ridge regression with empirical confidence intervals.</p>
+          </div>
+          <div class="card card-subtle">
+            <span class="eyebrow" style="margin-bottom:4px">OPTIMIZATION</span>
+            <h3>SciPy Linear Programming / OR-Tools</h3>
+            <p>Multi-period LP solver minimizing total landed cost and stockout risk.</p>
+          </div>
+          <div class="card card-subtle">
+            <span class="eyebrow" style="margin-bottom:4px">DEPLOYMENT</span>
+            <h3>GitHub Pages &amp; GitHub Actions</h3>
+            <p>Automated CI verification and dual static deployment of Main App + Judge Portal.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- G. Interactive Prototype Validation -->
+    <section id="prototype" class="section">
+      <div class="container">
+        <span class="eyebrow eyebrow-amber">06 / INTERACTIVE PROTOTYPE VALIDATION</span>
+        <h2>Live Decision-Support Sandbox (INR)</h2>
+
+        <div class="demo-banner">
+          <div>
+            <span class="status-badge badge-amber">SYNTHETIC DEMONSTRATION DATA</span>
+            <span style="margin-left:8px">
+              Interactive client-side simulation for judge validation. Adjust inputs below to test calculations in real time. Does not represent actual ABT-CPD operational figures.
+            </span>
+          </div>
+          <span class="mono" style="font-size:11px;color:var(--accent-forest)">FX Ref: 1 USD = ₹84.50 (Sample FBIL · 2026-11-29)</span>
+        </div>
+
+        <div class="proto-grid">
+          <!-- Controls -->
+          <div class="card">
+            <h3 style="margin-bottom:14px">Simulation Inputs</h3>
+
+            <div class="control-group">
+              <div class="control-label">
+                <span>Domestic Spot Price (₹/MT)</span>
+                <span id="valDomSpot" class="mono">₹510.70</span>
+              </div>
+              <input id="inDomSpot" type="number" step="1" value="510.70" class="control-input" />
+            </div>
+
+            <div class="control-group">
+              <div class="control-label">
+                <span>International FOB Quote</span>
+                <select id="inIntlCurr" class="control-select" style="width:auto;padding:2px 6px">
+                  <option value="INR">INR (₹)</option>
+                  <option value="USD">USD ($) → INR</option>
+                </select>
+              </div>
+              <input id="inIntlFob" type="number" step="0.5" value="448.00" class="control-input" />
+            </div>
+
+            <div class="control-group">
+              <div class="control-label">
+                <span>Import Duty (%)</span>
+                <span id="valDuty" class="mono">5.5%</span>
+              </div>
+              <input id="inDuty" type="range" min="0" max="20" step="0.5" value="5.5" />
+            </div>
+
+            <div class="control-group">
+              <div class="control-label">
+                <span>What-If Market Price Shock (%)</span>
+                <span id="valShock" class="mono">+0%</span>
+              </div>
+              <input id="inShock" type="range" min="-15" max="30" step="1" value="0" />
+            </div>
+
+            <div class="control-group">
+              <div class="control-label">
+                <span>Current Silo Stock (MT)</span>
+                <span id="valStock" class="mono">1,850 MT</span>
+              </div>
+              <input id="inStock" type="range" min="400" max="4500" step="50" value="1850" />
+            </div>
+
+            <div class="control-group" style="margin-bottom:0">
+              <div class="control-label">
+                <span>Daily Crush Consumption (MT/day)</span>
+                <span id="valBurn" class="mono">94 MT/d</span>
+              </div>
+              <input id="inBurn" type="range" min="40" max="160" step="2" value="94" />
+            </div>
+          </div>
+
+          <!-- Outputs & Charts -->
+          <div>
+            <div class="kpi-strip">
+              <div class="kpi-box">
+                <div class="kpi-box-label">Domestic Landed</div>
+                <div id="outDomLanded" class="kpi-box-val">₹529.20</div>
+                <div class="kpi-box-sub">Spot + ₹18.50 inland</div>
+              </div>
+              <div class="kpi-box">
+                <div class="kpi-box-label">Intl Landed (INR)</div>
+                <div id="outIntlLanded" class="kpi-box-val" style="color:var(--accent-forest)">₹535.14</div>
+                <div id="outIntlSub" class="kpi-box-sub">FOB + Frt + Duty + Port</div>
+              </div>
+              <div class="kpi-box">
+                <div class="kpi-box-label">Stock Cover</div>
+                <div id="outCover" class="kpi-box-val">20 days</div>
+                <div id="outStockVal" class="kpi-box-sub">Val: ₹9,44,795</div>
+              </div>
+              <div class="kpi-box">
+                <div class="kpi-box-label">Recommended Lot</div>
+                <div id="outRecQty" class="kpi-box-val">1,460 MT</div>
+                <div id="outRecChannel" class="kpi-box-sub">Domestic Spot</div>
+              </div>
+            </div>
+
+            <div class="chart-box">
+              <h4>Historical vs. 30-Day Forecast Price Curve (Synthetic Sample · ₹/MT)</h4>
+              <p class="chart-sub">Solid lines: historical observations · Dashed lines: projected trend under active shock</p>
+              <svg id="forecastSvg" class="chart-svg" viewBox="0 0 680 210" role="img" aria-label="Historical vs Forecast Price Chart"></svg>
+            </div>
+
+            <div class="chart-box">
+              <h4>Landed Cost Comparison Breakdown (₹/MT)</h4>
+              <p class="chart-sub">Domestic Ex-Mandi landed stack vs. International CIF + Duty + Port stack</p>
+              <svg id="compareSvg" class="chart-svg" viewBox="0 0 680 110" role="img" aria-label="Domestic vs International Landed Cost Comparison"></svg>
+            </div>
+
+            <div id="outRecommendation" class="rec-box"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- H. Expected Impact -->
+    <section id="impact" class="section section-white">
+      <div class="container">
+        <span class="eyebrow">07 / EXPECTED IMPACT</span>
+        <h2>Intended Operational &amp; Financial Benefits</h2>
+        <p class="lead">
+          Designed to support ABT-CPD procurement leadership with disciplined, data-backed execution.
+          <em>Note: No measured savings are claimed in this demonstration without verified operational data.</em>
+        </p>
+
+        <div class="grid-5" style="margin-top:28px">
+          <div class="card card-subtle">
+            <h3>Lower Landed Costs</h3>
+            <p>Systematic comparison of domestic vs. import parity avoids overpaying during spread inversions.</p>
+          </div>
+          <div class="card card-subtle">
+            <h3>Better Purchase Timing</h3>
+            <p>Forward price curves help stagger orders ahead of seasonal tightening.</p>
+          </div>
+          <div class="card card-subtle">
+            <h3>Disciplined Sourcing</h3>
+            <p>Transparent freight, FX, and duty accounting aligns commercial and supply-chain teams.</p>
+          </div>
+          <div class="card card-subtle">
+            <h3>Reduced Stock Risk</h3>
+            <p>Lead-time-aware reorder triggers prevent safety-stock erosion.</p>
+          </div>
+          <div class="card card-subtle">
+            <h3>Plant Continuity</h3>
+            <p>Uninterrupted raw-material availability for daily crushing schedules.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- I. Evaluation & Validation -->
+    <section id="evaluation" class="section">
+      <div class="container">
+        <span class="eyebrow">08 / EVALUATION &amp; VALIDATION</span>
+        <h2>Implementation Transparency Checklist</h2>
+        <p class="lead">Clear separation of live static capabilities, local full-stack services, and synthetic demonstration assumptions.</p>
+
+        <div class="card table-wrap" style="margin-top:24px;padding:0">
+          <table>
+            <thead>
+              <tr>
+                <th>Component / Capability</th>
+                <th>Status</th>
+                <th>Validation Notes &amp; Limitations</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Frontend Terminal &amp; Judge Portal</strong></td>
+                <td><span class="status-badge badge-forest">Implemented (Live)</span></td>
+                <td>React + Vite + Recharts main app and standalone HTML/CSS/JS Judge Portal both run statically on GitHub Pages with <code>en-IN</code> INR formatting.</td>
+              </tr>
+              <tr>
+                <td><strong>Forecasting Methodology</strong></td>
+                <td><span class="status-badge badge-forest">Implemented (Python + Fallback)</span></td>
+                <td>Local backend invokes Python <code>scikit-learn</code> Ridge seasonal-harmonic regression; static GitHub Pages uses deterministic client-side trend estimation.</td>
+              </tr>
+              <tr>
+                <td><strong>Optimization Methodology</strong></td>
+                <td><span class="status-badge badge-forest">Implemented (SciPy LP + Fallback)</span></td>
+                <td>Local backend solves a multi-period LP via <code>scipy.optimize.linprog</code> (HiGHS); static hosting uses a constraint-aware heuristic fallback.</td>
+              </tr>
+              <tr>
+                <td><strong>Data Assumptions &amp; FX Basis</strong></td>
+                <td><span class="status-badge badge-amber">Simulated (Demo Data)</span></td>
+                <td>365-day price series, silo capacities, and FX reference (<code>1 USD = ₹84.50</code>) are synthetic demonstration datasets, not actual ABT-CPD records.</td>
+              </tr>
+              <tr>
+                <td><strong>Backend &amp; MongoDB Persistence</strong></td>
+                <td><span class="status-badge badge-olive">Local / Server Only</span></td>
+                <td>Express.js + Mongoose + Python services are preserved in the repository for local/cloud deployment and are intentionally excluded from static GitHub Pages execution.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- J. Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="mono" style="font-size:11px;letter-spacing:0.1em;color:#A3B18A">SOYPRO AI – COMMODITY INTELLIGENCE TERMINAL</div>
+        <p style="margin:8px 0 0;font-size:16px;font-weight:600">
+          "Don't just predict the market. Make the right procurement decision."
+        </p>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/Baskar2005/SoyPro-AI-project" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
+        <a href="https://baskar2005.github.io/SoyPro-AI-project/" target="_blank" rel="noopener noreferrer">Live Application</a>
+        <a href="../">Open Main Terminal →</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
